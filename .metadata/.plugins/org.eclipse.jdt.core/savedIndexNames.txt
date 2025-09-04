@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\Rodrigo Freitas\OneDrive\Área de Trabalho\poo\.metadata\.plugins\org.eclipse.jdt.core
+1590169572.index
+3351338590.index
+1865797976.index
